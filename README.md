@@ -55,9 +55,14 @@ Evaluated Autopsy's basic forensic case management, file examination, ingest pro
 
 <!-- Add your Autopsy screenshots here -->
 
-![Autopsy Case](images/autopsy/autopsy-case.png)
-![Autopsy File Analysis](images/autopsy/autopsy-files.png)
-![Autopsy Keyword Search](<img width="1718" height="920" alt="AUTO-04-search png" src="https://github.com/user-attachments/assets/0b136bea-2611-4706-9c68-10019938b393" />)
+Data source and file listing
+<img width="1718" height="920" alt="AUTO-02-case png" src="https://github.com/user-attachments/assets/3f2be375-5cc6-4a6d-849e-c5931d617e18" />
+
+Ingest completion
+<img width="1718" height="920" alt="AUTO-03-files png" src="https://github.com/user-attachments/assets/36f46164-cbfa-4b44-9af4-667c2f322255" />
+
+Keyword search result
+<img width="1718" height="920" alt="AUTO-04-search png" src="https://github.com/user-attachments/assets/0b136bea-2611-4706-9c68-10019938b393" />
 
 ### 2. Wireshark – Network Forensics
 
@@ -81,9 +86,14 @@ Evaluated Wireshark's packet inspection and network traffic analysis capabilitie
 
 <!-- Add your Wireshark screenshots here -->
 
-![Wireshark Packet Analysis](images/wireshark/packet-analysis.png)
-![Wireshark DNS Filter](images/wireshark/dns-filter.png)
-![Wireshark Protocol Hierarchy](images/wireshark/protocol-hierarchy.png)
+Wireshark Packet Analysis
+<img width="1718" height="920" alt="WS-02-packets png" src="https://github.com/user-attachments/assets/9259fc5c-fe1b-415e-af87-067662910eec" />
+
+Wireshark DNS Filter
+<img width="1718" height="920" alt="WS-03-dns png" src="https://github.com/user-attachments/assets/d51eb644-acab-458c-bc5d-2484e30a42a1" />
+
+Wireshark Protocol Hierarchy
+<img width="1718" height="920" alt="WS-04-protocols png" src="https://github.com/user-attachments/assets/9a1c877a-bce1-432a-9615-d11740f3cd2c" />
 
 ### 3. Volatility 3 – Memory Forensics
 
@@ -108,9 +118,14 @@ Evaluated Volatility 3 for analyzing a Windows memory image obtained from the Me
 
 <!-- Add your Volatility 3 screenshots here -->
 
-![Volatility System Information](images/volatility/system-info.png)
-![Volatility Process Analysis](images/volatility/process-analysis.png)
-![Volatility Network Analysis](images/volatility/network-analysis.png)
+Volatility System Information
+<img width="1718" height="920" alt="VOL-03-image-info" src="https://github.com/user-attachments/assets/8c89bb96-bd0d-44fe-acc2-64f951afc52f" />
+
+Volatility Process Analysis
+<img width="1718" height="920" alt="VOL-05-process-tree" src="https://github.com/user-attachments/assets/ac1ed93b-38b9-4fc8-b23e-4cc5e3aeb5db" />
+
+Volatility Network Analysis
+<img width="1718" height="920" alt="VOL-07-network-scan" src="https://github.com/user-attachments/assets/70ffd3d5-2669-4509-99be-18d5f0b7ef08" />
 
 ### 4. ALEAPP – Mobile Forensics
 
@@ -133,9 +148,14 @@ Evaluated Android Logs Events And Protobuf Parser (ALEAPP) using a sample Androi
 
 <!-- Add your ALEAPP screenshots here -->
 
-![ALEAPP Execution](images/aleapp/execution.png)
-![ALEAPP HTML Report](images/aleapp/html-report.png)
-![ALEAPP Report Verification](images/aleapp/report-verification.png)
+ALEAPP Execution
+<img width="1718" height="920" alt="ALEAPP-10-Analysis-Execution" src="https://github.com/user-attachments/assets/79c0d0b6-c747-404f-9005-c4bbd7bb2f73" />
+
+ALEAPP HTML Report
+<img width="1718" height="920" alt="ALEAPP-12-Main-HTML-Report" src="https://github.com/user-attachments/assets/fd60110f-476a-4027-a2dd-1802bfdf0855" />
+
+ALEAPP Report Verification
+<img width="1718" height="920" alt="ALEAPP-17-Report-Verification-Match" src="https://github.com/user-attachments/assets/d1d22cc9-f4e9-476d-9fec-849c032b8180" />
 
 ### 5. YARA – Malware Analysis
 
@@ -157,9 +177,14 @@ Evaluated YARA's rule-based pattern-matching capabilities using controlled synth
 
 <!-- Add your YARA screenshots here -->
 
-![YARA Rule](images/yara/yara-rule.png)
-![YARA Positive Match](images/yara/positive-match.png)
-![YARA Negative Match](images/yara/negative-match.png)
+YARA Rule
+<img width="1718" height="920" alt="YARA-02-rule" src="https://github.com/user-attachments/assets/784fbe0d-6f4b-43d2-94f7-ae859227f3a4" />
+
+YARA Positive Match
+<img width="1718" height="920" alt="YARA-03-positive-match" src="https://github.com/user-attachments/assets/591d6e72-2dd4-4079-a1de-82474c312523" />
+
+YARA Negative Match
+<img width="1718" height="920" alt="YARA-04-negative-match" src="https://github.com/user-attachments/assets/daeb8bf5-3378-45ad-a013-55d439796f35" />
 
 ## Methodology
 
