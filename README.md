@@ -57,7 +57,7 @@ Evaluated Autopsy's basic forensic case management, file examination, ingest pro
 
 ![Autopsy Case](images/autopsy/autopsy-case.png)
 ![Autopsy File Analysis](images/autopsy/autopsy-files.png)
-![Autopsy Keyword Search](images/autopsy/autopsy-search.png)
+![Autopsy Keyword Search](<img width="1718" height="920" alt="AUTO-04-search png" src="https://github.com/user-attachments/assets/0b136bea-2611-4706-9c68-10019938b393" />)
 
 ### 2. Wireshark – Network Forensics
 
